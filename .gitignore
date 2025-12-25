@@ -1,0 +1,47 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore logs
+*.log
+error_log
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore sensitive configuration (you may want to keep config.php for demo)
+# includes/config.php
+
+# Ignore uploaded files (keep sample files)
+uploads/*.pdf
+uploads/*.jpg
+uploads/*.jpeg
+uploads/*.png
+uploads/*.gif
+!uploads/.gitkeep
+
+# Ignore vendor directory if using Composer
+vendor/
+
+# Ignore node_modules if any
+node_modules/
+
+# Ignore cache files
+cache/
+*.cache
+
+# Ignore backup files
+*.bak
+*.backup
+
+# Environment files
+.env
+.env.local
+.env.production
